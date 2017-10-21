@@ -4,5 +4,6 @@
 > 2. [문서작성 방법](https://github.com/happyer16/coupleMap/wiki/test )
 > 3. [커밋 작성법](https://github.com/happyer16/coupleMap/wiki/%EC%BB%A4%EB%B0%8B-%EB%A9%94%EC%8B%9C%EC%A7%80-%EC%9E%91%EC%84%B1%EB%B2%95)
 > 4. [개발 환경 구성 및 시작](https://github.com/happyer16/CoupleMap/wiki/%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD-%EA%B5%AC%EC%84%B1)
+> 5. [테스트하기](https://github.com/happyer16/CoupleMap/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8%ED%95%98%EA%B8%B0)
 ### **회의록** 
 > 1. [10월3주차_계획](https://github.com/happyer16/coupleMap/wiki/%ED%9A%8C%EC%9D%98_10%EC%9B%943%EC%A3%BC%EC%B0%A8 )
