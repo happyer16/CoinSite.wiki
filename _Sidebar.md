@@ -6,4 +6,5 @@
 > 4. [테스트하기](https://github.com/happyer16/CoupleMap/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8%ED%95%98%EA%B8%B0)
 > 5. 문서 작성하기
 ### **회의록** 
-> 1. [10월3주차_계획](https://github.com/happyer16/coupleMap/wiki/%ED%9A%8C%EC%9D%98_10%EC%9B%943%EC%A3%BC%EC%B0%A8 )
+> 1. [171020_계획](https://github.com/happyer16/coupleMap/wiki/%ED%9A%8C%EC%9D%98_10%EC%9B%943%EC%A3%BC%EC%B0%A8 )
+> 2. [171024_첫회식](https://github.com/happyer16/CoupleMap/wiki/171024_%ED%9A%8C%EC%8B%9D)
