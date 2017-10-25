@@ -1,10 +1,11 @@
 # Wiki
 ### **개발 환경** 
 > 1. [마크다운 작성 방법](https://github.com/happyer16/CoupleMap/wiki/%EB%A7%88%ED%81%AC%EB%8B%A4%EC%9A%B4-%EB%AC%B8%EC%84%9C-%EC%9E%91%EC%84%B1%EB%B2%95)
-> 2. [커밋 작성법](https://github.com/happyer16/coupleMap/wiki/%EC%BB%A4%EB%B0%8B-%EB%A9%94%EC%8B%9C%EC%A7%80-%EC%9E%91%EC%84%B1%EB%B2%95)
-> 3. [개발 환경 구성 및 시작](https://github.com/happyer16/CoupleMap/wiki/%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD-%EA%B5%AC%EC%84%B1)
-> 4. [테스트하기](https://github.com/happyer16/CoupleMap/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8%ED%95%98%EA%B8%B0)
-> 5. 문서 작성하기
+> 2. [커밋 작성법(필수)](https://github.com/happyer16/coupleMap/wiki/%EC%BB%A4%EB%B0%8B-%EB%A9%94%EC%8B%9C%EC%A7%80-%EC%9E%91%EC%84%B1%EB%B2%95)
+> 3. [로드맵(진행중)](https://github.com/happyer16/coupleMap/wiki/_new)
+> 4. [개발 환경 구성 및 시작](https://github.com/happyer16/CoupleMap/wiki/%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD-%EA%B5%AC%EC%84%B1)
+> 5. [테스트하기](https://github.com/happyer16/CoupleMap/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8%ED%95%98%EA%B8%B0)
+> 6. 문서 작성하기
 ### **회의록** 
 > 1. [171020_계획](https://github.com/happyer16/coupleMap/wiki/%ED%9A%8C%EC%9D%98_10%EC%9B%943%EC%A3%BC%EC%B0%A8 )
 > 2. [171024_첫회식](https://github.com/happyer16/CoupleMap/wiki/171024_%ED%9A%8C%EC%8B%9D)
