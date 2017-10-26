@@ -9,3 +9,5 @@
 ### **회의록** 
 > 1. [171020_계획](https://github.com/happyer16/coupleMap/wiki/%ED%9A%8C%EC%9D%98_10%EC%9B%943%EC%A3%BC%EC%B0%A8 )
 > 2. [171024_첫회식](https://github.com/happyer16/CoupleMap/wiki/171024_%ED%9A%8C%EC%8B%9D)
+### **이슈일기**
+> 1. [Linux서버환경구성](https://github.com/happyer16/CoupleMap/wiki/Linux-%EC%84%9C%EB%B2%84%ED%99%98%EA%B2%BD%EA%B5%AC%EC%84%B1)
