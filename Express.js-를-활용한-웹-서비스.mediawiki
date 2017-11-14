@@ -7,3 +7,20 @@
 익스프레스는 가볍고 유연하게 웹 프레임웍을 구성할 수 있는 장점이 있습니다. 이것은 미들웨어(Middleware) 구조 때문에 가능한 것입니다. 자바스크립트 코드로 작성된 다양한 기능의 미들웨어는 개발자가 필요한 것만 선택하여 익스프레스와 결합해 사용할 수 있습니다. 
 
 이후 Express 설치와 기본 구조에 대한 설명...
+
+* npm으로 express module을 설치하고 express 프로젝트를 생성할 수 있다. (npm install express -g) 여기서 -g 옵션을 추가하면 글로벌로 모듈을 설치할 수 있다.
+
+express --session --ejs --css stylus myapp
+명령을 다음과 같이 하면 express 프로젝트가 해당 cmd 명령을 하는 폴더에서 생성이 되며 기본 디렉토리 및 파일이 생성된다.
+여기서
+  * --session HTTP session 을 사용하겠다는 것이다.
+  * --ejs는 템플릿 렌더링 엔진으로 ejb을 사용하겠다는 것이다.(우리는 front-end를 angular또는 react를 사용할 것 이기 때문에 지정할 필요가 없음)
+  
+##express.js의 하위 계층 Node.js의 HTTP server
+
+##express.js의 중간 계층 Connect 미들웨어
+
+##Router
+
+* Router는 특정 URL로 들어오는 HTTP Request를 처리하는 패턴이다. 즉 서로 다른 요청들을 각각에 맞는 핸들러와 매핑해주는 기능
+express에서는 보통 각 URL과 Method에 맵핑되는 function을 /routes/ 디렉토리 아래에 모듈로 만들어 놓고 require를 사용해서 불러서 사용하게 된다.
