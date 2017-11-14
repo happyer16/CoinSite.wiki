@@ -11,7 +11,7 @@
 > 2. [171024_첫회식](https://github.com/happyer16/CoupleMap/wiki/171024_%ED%9A%8C%EC%8B%9D)
 > 3. [171027_계획2](https://github.com/happyer16/CoupleMap/wiki/171027_%EA%B3%84%ED%9A%8D2)
 > 4. [171103](https://github.com/happyer16/CoupleMap/wiki/171103)
-### ** Background 지식 **
+### **Background**
 > 1. [Express.js 모듈](https://github.com/happyer16/CoupleMap/wiki/Express.js-%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%EC%9B%B9-%EC%84%9C%EB%B9%84%EC%8A%A4)
 ### **이슈일기**
 > 1. [Linux서버환경구성](https://github.com/happyer16/CoupleMap/wiki/Linux-%EC%84%9C%EB%B2%84%ED%99%98%EA%B2%BD%EA%B5%AC%EC%84%B1)
