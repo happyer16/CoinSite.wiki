@@ -14,8 +14,8 @@ express --session --ejs --css stylus myapp
 명령을 다음과 같이 하면 express 프로젝트가 해당 cmd 명령을 하는 폴더에서 생성이 되며 기본 디렉토리 및 파일이 생성된다.
 여기서
 
-  * --session HTTP session 을 사용하겠다는 것이다.
-  * --ejs는 템플릿 렌더링 엔진으로 ejb을 사용하겠다는 것이다.(우리는 front-end를 angular또는 react를 사용할 것 이기 때문에 지정할 필요가 없음)
+* --session HTTP session 을 사용하겠다는 것이다.
+* --ejs는 템플릿 렌더링 엔진으로 ejb을 사용하겠다는 것이다.(우리는 front-end를 angular또는 react를 사용할 것 이기 때문에 지정할 필요가 없음)
   
 ##express.js의 하위 계층 Node.js의 HTTP server
 
