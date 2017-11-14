@@ -23,5 +23,4 @@ express --session --ejs --css stylus myapp
 
 ##Router
 
-* Router는 특정 URL로 들어오는 HTTP Request를 처리하는 패턴이다. 즉 서로 다른 요청들을 각각에 맞는 핸들러와 매핑해주는 기능
-express에서는 보통 각 URL과 Method에 맵핑되는 function을 /routes/ 디렉토리 아래에 모듈로 만들어 놓고 require를 사용해서 불러서 사용하게 된다.
+* Router는 특정 URL로 들어오는 HTTP Request를 처리하는 패턴이다. 즉 서로 다른 요청들을 각각에 맞는 핸들러와 매핑해주는 기능, express에서는 보통 각 URL과 Method에 맵핑되는 function을 /routes/ 디렉토리 아래에 모듈로 만들어 놓고 require를 사용해서 불러서 사용하게 된다.
