@@ -12,6 +12,7 @@
 > 3. [171027_계획2](https://github.com/happyer16/CoupleMap/wiki/171027_%EA%B3%84%ED%9A%8D2)
 > 4. [171103](https://github.com/happyer16/CoupleMap/wiki/171103)
 > 5. [171114](https://github.com/happyer16/CoupleMap/wiki/11%EC%9B%94-14%EC%9D%BC)
+> 6. [171127](https://github.com/happyer16/CoupleMap/wiki/171127)
 ### **Background**
 > 1. [Node.js의 장단점 (from 조대협의 블로그)](https://github.com/happyer16/CoupleMap/wiki/Node.js-%EC%9E%A5%EB%8B%A8%EC%A0%90%EC%97%90-%EB%8C%80%ED%95%B4%EC%84%9C-(from-%EC%A1%B0%EB%8C%80%ED%98%91%EC%9D%98-%EB%B8%94%EB%A1%9C%EA%B7%B8))
 > 2. [Express.js 모듈](https://github.com/happyer16/CoupleMap/wiki/Express.js-%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%EC%9B%B9-%EC%84%9C%EB%B9%84%EC%8A%A4)
