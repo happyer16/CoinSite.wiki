@@ -1,4 +1,6 @@
 # Wiki
+### **계 획**
+> [2월 계획](https://github.com/happyer16/CoupleMap/wiki/%EA%B3%84%ED%9A%8D)
 ### **개발 환경** 
 > 1. [마크다운 작성 방법](https://github.com/happyer16/CoupleMap/wiki/%EB%A7%88%ED%81%AC%EB%8B%A4%EC%9A%B4-%EB%AC%B8%EC%84%9C-%EC%9E%91%EC%84%B1%EB%B2%95)
 > 2. [커밋 작성법(필수)](https://github.com/happyer16/coupleMap/wiki/%EC%BB%A4%EB%B0%8B-%EB%A9%94%EC%8B%9C%EC%A7%80-%EC%9E%91%EC%84%B1%EB%B2%95)
