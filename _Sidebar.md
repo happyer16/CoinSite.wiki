@@ -17,7 +17,8 @@
 > 5. [171114](https://github.com/happyer16/CoupleMap/wiki/11%EC%9B%94-14%EC%9D%BC)
 > 6. [171127](https://github.com/happyer16/CoupleMap/wiki/171127)
 > 7. [171201_기능회의](https://github.com/happyer16/CoupleMap/wiki/171201_%EA%B8%B0%EB%8A%A5-%ED%9A%8C%EC%9D%98)
-> 8. [180201_가격 가져오기](https://github.com/happyer16/CoupleMap/wiki/%EC%8B%A4%EC%8B%9C%EA%B0%84-%EA%B0%80%EA%B2%A9-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0)
+> 8. [180201_2월계획(가격 가져오기)](https://github.com/happyer16/CoupleMap/wiki/%EC%8B%A4%EC%8B%9C%EA%B0%84-%EA%B0%80%EA%B2%A9-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0)
+> 9. [180305_3월계획(회원별 투자내역 저장)](https://github.com/happyer16/CoinSite/wiki/%ED%9A%8C%EC%9B%90-%EA%B8%B0%EB%8A%A5-%EB%B0%8F-GUI-%EC%A0%95%EB%A6%AC)
 ### **Background**
 ### **이슈일기**
 > 1. [Linux서버환경구성](https://github.com/happyer16/CoupleMap/wiki/Linux-%EC%84%9C%EB%B2%84%ED%99%98%EA%B2%BD%EA%B5%AC%EC%84%B1)
