@@ -1,6 +1,6 @@
 # Wiki
 ### **계 획**
-> [2월 계획](https://github.com/happyer16/CoupleMap/wiki/%EA%B3%84%ED%9A%8D)
+> [계획](https://github.com/happyer16/CoupleMap/wiki/%EA%B3%84%ED%9A%8D)
 ### **개발 환경** 
 > 0. [개발 스택](https://github.com/happyer16/CoinSite/wiki/%EA%B0%9C%EB%B0%9C-%EC%8A%A4%ED%83%9D)
 > 1. [마크다운 작성 방법](https://github.com/happyer16/CoupleMap/wiki/%EB%A7%88%ED%81%AC%EB%8B%A4%EC%9A%B4-%EB%AC%B8%EC%84%9C-%EC%9E%91%EC%84%B1%EB%B2%95)
